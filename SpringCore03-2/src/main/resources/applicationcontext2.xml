@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- bean definitions here -->
+  
+  <bean class="com.telusko.bean.Employee" id="emp4">
+  <constructor-arg index="0" value="6703" ></constructor-arg>
+  <constructor-arg index="1" value="Nihith" ></constructor-arg>
+  <constructor-arg index="2" value="100000" ></constructor-arg>
+  <constructor-arg index="3" value="Warangal" ></constructor-arg>
+  </bean>
+  
+</beans>

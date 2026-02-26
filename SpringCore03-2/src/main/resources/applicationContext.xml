@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- bean definitions here -->
+  
+  <bean class="com.telusko.bean.Employee" id="emp1">
+  <constructor-arg value="6702" ></constructor-arg>
+  <constructor-arg value="Harshith Akkati" ></constructor-arg>
+  <constructor-arg value="100000" ></constructor-arg>
+  <constructor-arg value="Warangal" ></constructor-arg>
+  </bean>
+  
+  <bean class="com.telusko.bean.Employee" id="emp2">
+  <constructor-arg index="0" value="6752" ></constructor-arg>
+  <constructor-arg index="1" value="Rathan" ></constructor-arg>
+  <constructor-arg index="2" value="100000" ></constructor-arg>
+  <constructor-arg index="3" value="Warangal" ></constructor-arg>
+  </bean>
+  
+  <bean class="com.telusko.bean.Employee" id="emp3">
+  <constructor-arg name="id" value="6763" ></constructor-arg>
+  <constructor-arg name="name" value="Lokesh" ></constructor-arg>
+  <constructor-arg name="salary" value="100000" ></constructor-arg>
+  <constructor-arg name="addr" value="ongole" ></constructor-arg>
+  </bean>
+  
+  
+
+<!--    <bean class="com.telusko.bean.Employee">  -->
+<!--      <property name="id" value="6702"></property> -->
+<!--      <property name="name" value="Harshith Akkati"></property> -->
+<!--      <property name="salary" value="100000"></property> -->
+<!--      <property name="addr" value="Warangal"></property> -->
+<!--    </bean> -->
+
+</beans>

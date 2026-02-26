@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+        
+<!--     xsi:schemaLocation=" 
+         http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd" 
+         default-autowire="byType"> -->
+
+    <!-- bean definitions here -->
+    <bean class="com.telusko.services.FedEx" id="fedEx" primary="true" />
+    <bean class="com.telusko.services.DHL" id="dhl" />
+    <bean class="com.telusko.services.BlueDart" id="blueDart" autowire-candidate="false" />
+    
+<!--     <bean class="com.telusko.main.Amazon" id="amazon" autowire="byName" /> -->
+<!--          <bean class="com.telusko.main.Amazon" id="amazon" autowire="byType" /> -->
+    <bean class="com.telusko.main.Amazon" id="amazon" autowire="constructor" />
+<!--     <bean class="com.telusko.main.Amazon" id="amazon" autowire="default" /> -->
+<!--     <bean class="com.telusko.main.Amazon" id="amazon" autowire="no" /> -->
+
+</beans>

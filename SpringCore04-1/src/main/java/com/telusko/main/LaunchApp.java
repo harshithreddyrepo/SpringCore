@@ -1,0 +1,12 @@
+package com.telusko.main;
+
+import org.springframework.context.support.ClassPathXmlApplicationContext;
+import org.springframework.context.ApplicationContext;
+
+public class LaunchApp {
+
+	public static void main(String[] args) {
+		ApplicationContext container = new ClassPathXmlApplicationContext("applicationcontext.xml");
+	}
+
+}
